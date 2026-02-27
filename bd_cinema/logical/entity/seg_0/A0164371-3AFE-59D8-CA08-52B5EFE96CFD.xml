@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A0164371-3AFE-59D8-CA08-52B5EFE96CFD" name="BILETE">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:11:21 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_BILET" id="D0A922E8-C460-8D4B-D253-AF33B5DCF830">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:11:27 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DATA_ACHIZITIONARII" id="DF2691DD-2323-68BE-5546-A0C4243DF6E3">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:11:57 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>bilete_data_achiziotionarii_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_PROIECTIE" id="62090815-E6E5-5712-E3DB-E216F48A7C8A">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:37:54 UTC</createdTime>
+<generatorID>BFF47089-A193-B9B6-AECA-57E1282D08B2</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>F868854A-524C-DF47-CCC0-325B5471C769</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_CLIENT" id="D01CB66D-D25E-1DEA-E234-613163AC281D">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:55:48 UTC</createdTime>
+<generatorID>3AABA223-F37D-2ED3-CB97-8380F4D97867</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>C062A477-FEB1-4A33-42F5-04ACA8240BBA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_SCAUN" id="FCC7BB8A-6607-3792-00BE-53D6B02A2261">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:08:56 UTC</createdTime>
+<generatorID>F90A48D9-A364-9F78-4401-D8E635EA0CBB</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>22D2DA4B-C86B-1054-E214-BE62E3023A31</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4B7B7CE1-22EE-B386-DE75-95059D91FCBE" name="BILETE PK">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:11:55 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D0A922E8-C460-8D4B-D253-AF33B5DCF830</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="4FF449E7-6FC2-6FB1-4E47-2B867DFD802E" name="bilete_proiectie_scaun_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-12-04 23:13:17 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<newElementsIDs>62090815-E6E5-5712-E3DB-E216F48A7C8A,FCC7BB8A-6607-3792-00BE-53D6B02A2261</newElementsIDs>
+<usedAttributes>
+<attributeRef>62090815-E6E5-5712-E3DB-E216F48A7C8A</attributeRef>
+<attributeRef>FCC7BB8A-6607-3792-00BE-53D6B02A2261</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2DDA4F79-CB29-836D-9152-3851E3ABE6EF" containerWithKeyObject="ABD81EBB-85F5-6CDE-D7A3-70BA8CCC3806" localFKIndex="220503D4-EAA9-FC29-5B1B-E31B39258A14" name="scaune_bilete_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>F90A48D9-A364-9F78-4401-D8E635EA0CBB</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<referredTableLongName>SCAUNE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D3D44BC3-0DD9-AF5C-EE50-C9ADC593A4DF</referredTableID>
+<keyObject>7E7225FA-C5A6-F317-96EB-98E19272D327</keyObject>
+<referredKeyID>7E7225FA-C5A6-F317-96EB-98E19272D327</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_SCAUN</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

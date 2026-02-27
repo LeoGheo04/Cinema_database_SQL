@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="PROIECTII" directorySegmentName="seg_0" id="97B1FCC8-35A3-9837-0FC2-9944396B8188">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_SALA" id="255F3756-F147-0958-2583-FBFEB0B619D6">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_FILM" id="5AE8EDEE-C29B-5C14-3CAA-5E573BCDB307">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PROIECTIE" id="7E33689D-30EB-57BB-77BF-92D5DCECBA74">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ORAR_INCEPUT" id="9F8B1B5A-F77C-4023-5538-1C7890032376">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ORAR_SFARSIT" id="B4CC3AFA-C002-32F9-10F6-0B3CEE6923D4">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PRET_BILET" id="CCDDB935-8E5C-DD52-FC4C-3AE6A09734C3">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="filme_proiectii_fk" id="0A9CA20B-0E6B-8E4B-29CB-5FABB15934D7">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="sali_proiectii_fk" id="D7F2F8F5-D422-15A1-79F7-AF30AB87F99A">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PROIECTII_PK" id="C8A83E75-DD98-8E7C-06D2-4D07383E89CF">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

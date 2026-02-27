@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ABD81EBB-85F5-6CDE-D7A3-70BA8CCC3806" name="BILETE">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>A0164371-3AFE-59D8-CA08-52B5EFE96CFD</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_BILET" id="EB32DDC1-C36E-15BD-10DC-F06B7B7C424B">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>D0A922E8-C460-8D4B-D253-AF33B5DCF830</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_ACHIZITIONARII" id="0F401C8B-2A3A-1B64-C429-E75BD34CE6A8">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>DF2691DD-2323-68BE-5546-A0C4243DF6E3</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>bilete_data_achiziotionarii_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_PROIECTIE" id="5C8116E8-E139-E3F3-15B5-ED8D45ADB103">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>62090815-E6E5-5712-E3DB-E216F48A7C8A</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7A19EB08-A812-1445-D8A3-B275E6551E48" referredColumn="7E33689D-30EB-57BB-77BF-92D5DCECBA74"/>
+</associations>
+</Column>
+<Column name="ID_SCAUN" id="13B62063-035F-A2D4-1435-87C3D87F3C54">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>FCC7BB8A-6607-3792-00BE-53D6B02A2261</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2DDA4F79-CB29-836D-9152-3851E3ABE6EF" referredColumn="ED135CCC-ECBF-110B-0BF8-A2CFB4C2DB5D"/>
+</associations>
+</Column>
+<Column name="ID_CLIENT" id="11ED9CF4-4795-838A-842C-8381921A7E17">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>D01CB66D-D25E-1DEA-E234-613163AC281D</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="16C08289-6A33-C193-80B7-C0F490BAE7E3" referredColumn="AF823765-C9F0-5A0D-86DE-20C2E1BC1FEA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C2242E37-47DD-7929-F2F9-E5246F1C1564" name="BILETE_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>4B7B7CE1-22EE-B386-DE75-95059D91FCBE</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB32DDC1-C36E-15BD-10DC-F06B7B7C424B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7214CCBD-CC7A-BCB7-8AC4-C61ABC860DD0" name="bilete_proiectie_scaun_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-12-04 23:14:44 UTC</createdTime>
+<generatorID>4FF449E7-6FC2-6FB1-4E47-2B867DFD802E</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C8116E8-E139-E3F3-15B5-ED8D45ADB103"/>
+<colUsage columnID="13B62063-035F-A2D4-1435-87C3D87F3C54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DC63892F-9997-E735-F6C3-6FFBFF04F61C" name="clienti_bilete_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>3AABA223-F37D-2ED3-CB97-8380F4D97867</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="11ED9CF4-4795-838A-842C-8381921A7E17"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="75E7ED3E-BF37-6A2C-9CA5-68AA68E1E739" name="proectii_bilete_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>BFF47089-A193-B9B6-AECA-57E1282D08B2</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5C8116E8-E139-E3F3-15B5-ED8D45ADB103"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="220503D4-EAA9-FC29-5B1B-E31B39258A14" name="scaune_bilete_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>F90A48D9-A364-9F78-4401-D8E635EA0CBB</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="13B62063-035F-A2D4-1435-87C3D87F3C54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

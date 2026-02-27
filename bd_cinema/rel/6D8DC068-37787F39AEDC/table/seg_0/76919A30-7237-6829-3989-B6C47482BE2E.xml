@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="76919A30-7237-6829-3989-B6C47482BE2E" name="SALI">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>5F3E3F37-C014-B444-576F-CD6222EF65E3</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_SALA" id="45B57350-06A4-58F4-B078-EC38E65639A1">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>F0A9B729-B033-2396-0989-F597059CF020</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MAX_RAND" id="B9891EF3-B45E-0333-F887-38A7EDC9208F">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 19:33:33 UTC</createdTime>
+<generatorID>D45CB9BF-2232-F0CA-3A2A-72B546158A8B</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MAX_POZITIE" id="4E735E92-1DF9-DD9F-696D-16D10F666B18">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 19:33:33 UTC</createdTime>
+<generatorID>50865B60-7521-3594-FF9C-F0A65CE0B480</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D7DF3A36-517B-FABC-DA16-7526C4F84F8E" name="SALI_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>8C370908-CE6F-F40E-A558-334F1AEF26A1</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45B57350-06A4-58F4-B078-EC38E65639A1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

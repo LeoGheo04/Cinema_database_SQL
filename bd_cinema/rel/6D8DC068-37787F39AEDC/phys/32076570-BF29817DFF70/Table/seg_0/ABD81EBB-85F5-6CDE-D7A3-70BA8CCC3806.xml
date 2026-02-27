@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="BILETE" directorySegmentName="seg_0" id="ABD81EBB-85F5-6CDE-D7A3-70BA8CCC3806">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="DATA_ACHIZITIONARII" id="0F401C8B-2A3A-1B64-C429-E75BD34CE6A8">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<defaultValue>SYSDATE</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="ID_CLIENT" id="11ED9CF4-4795-838A-842C-8381921A7E17">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_SCAUN" id="13B62063-035F-A2D4-1435-87C3D87F3C54">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PROIECTIE" id="5C8116E8-E139-E3F3-15B5-ED8D45ADB103">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_BILET" id="EB32DDC1-C36E-15BD-10DC-F06B7B7C424B">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="scaune_bilete_fk" id="220503D4-EAA9-FC29-5B1B-E31B39258A14">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="proectii_bilete_fk" id="75E7ED3E-BF37-6A2C-9CA5-68AA68E1E739">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="clienti_bilete_fk" id="DC63892F-9997-E735-F6C3-6FFBFF04F61C">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="BILETE_PK" id="C2242E37-47DD-7929-F2F9-E5246F1C1564">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="bilete_proiectie_scaun_uk" id="7214CCBD-CC7A-BCB7-8AC4-C61ABC860DD0">
+<createdBy>root</createdBy>
+<createdTime>2025-12-04 23:14:44 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

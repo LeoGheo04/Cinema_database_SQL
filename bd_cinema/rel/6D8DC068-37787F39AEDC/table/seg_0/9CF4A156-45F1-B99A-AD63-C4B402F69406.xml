@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9CF4A156-45F1-B99A-AD63-C4B402F69406" name="CLIENTI">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>E2B96151-BA28-2C38-ED86-F2A0FD598EB9</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_CLIENT" id="AF823765-C9F0-5A0D-86DE-20C2E1BC1FEA">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>C062A477-FEB1-4A33-42F5-04ACA8240BBA</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUME" id="41DC60FC-4621-309D-0B2B-827E1DFF9977">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>E20CFB61-7040-759C-3A0F-D87E42A7B43C</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_INREGISTRARII" id="1F50B4B2-F13E-E15F-7A8E-A757C35F10D8">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>8720923E-6D68-08A9-2CCB-8ABB79F28F06</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>clienti_data_inregistrarii_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMAIL" id="CF22B298-D6D2-41B3-BED7-14AEED76CE67">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>A97FC129-A670-EA03-2A93-C6B398CFC1B2</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>clienti_email_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="regexp_like (email, &apos;[a-z0-9._%-]+@[a-z0-9._%-]+\.[a-z]{2,4}&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFON" id="594ED0ED-8D3A-F5C6-CD48-A6643CDF7739">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>FA2E3BB6-32F0-A1E9-B173-49F838FDD85C</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_NASTERII" id="4D79A2E8-A201-2E80-1EF1-D7723ECEB561">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>70587F6E-657E-7BBF-0FCC-AF4F9E3B6EFD</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CE3336DD-74EA-09E3-0ADD-ECE30DFA95EF" name="CLIENTI_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>7A2F2D7A-695D-D0F3-DA88-8B4C561DBB06</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AF823765-C9F0-5A0D-86DE-20C2E1BC1FEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5F1191CE-EFE7-5B95-B6C9-C9AE8B272053" name="client_email_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>343CAFDC-4FB4-B75D-D3B0-7A87CF2FB596</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF22B298-D6D2-41B3-BED7-14AEED76CE67"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

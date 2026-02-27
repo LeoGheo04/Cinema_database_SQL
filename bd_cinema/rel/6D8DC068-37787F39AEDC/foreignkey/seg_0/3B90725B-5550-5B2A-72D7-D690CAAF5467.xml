@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3B90725B-5550-5B2A-72D7-D690CAAF5467" containerWithKeyObject="EEB0CB8F-416F-67CA-A9C9-AF63805C5E0E" localFKIndex="5B14F8E4-DEB2-C1EE-E4E6-06F55A26D948" name="filme_regizori_filme_fkv2">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>12FD7441-59C5-4018-9BAD-71E5CF533818</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<referredTableLongName>REGIZORI_FILME</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>059414D4-3D4D-A7C0-8B66-297751FDD49F</referredTableID>
+<keyObject>CFE1805B-CBC8-4948-092F-A1BF25ED9B85</keyObject>
+<referredKeyID>CFE1805B-CBC8-4948-092F-A1BF25ED9B85</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_REGIZOR</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

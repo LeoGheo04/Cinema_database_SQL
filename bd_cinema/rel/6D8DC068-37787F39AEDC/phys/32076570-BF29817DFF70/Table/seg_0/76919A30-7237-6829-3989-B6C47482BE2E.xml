@@ -1,0 +1,36 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="SALI" directorySegmentName="seg_0" id="76919A30-7237-6829-3989-B6C47482BE2E">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_SALA" id="45B57350-06A4-58F4-B078-EC38E65639A1">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAX_POZITIE" id="4E735E92-1DF9-DD9F-696D-16D10F666B18">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 19:33:33 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAX_RAND" id="B9891EF3-B45E-0333-F887-38A7EDC9208F">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 19:33:33 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="SALI_PK" id="D7DF3A36-517B-FABC-DA16-7526C4F84F8E">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6B3E7B7D-C15E-B567-48D2-63D8DAB7FC67" name="DETALII_FILME">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>A0A4D0BA-9969-E10A-6994-ECA15C4AA127</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_FILM" id="6E24DC22-A428-BB3D-BBD8-C8FEFF9B7D31">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:25:53 UTC</createdTime>
+<generatorID>DBA9A591-BB43-AC02-6093-EAADE1BBC154</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="52CEFEB7-50AE-1DC1-99AE-8678D97AB499" referredColumn="6BB71C59-DCDB-F41D-B426-B6C03916A653"/>
+</associations>
+</Column>
+<Column name="DURATA" id="75407481-2DE2-582A-AFC7-1663E71F1EBF">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>E33E3DC4-6AF0-9A9F-9EDD-54F5AA57986B</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>detalii_filme_durata_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="TO_CHAR ( DURATA, &apos;HH24:MI:SS&apos; ) &gt;= &apos;00:40:00&apos;"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_LANSARII" id="84D08AB0-E1B7-44C4-A9DB-36A3CD25D6EA">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>20F07D41-4D26-4FEE-4BF4-25C0CE4C3785</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LIMBA_NATIVA" id="16A739BB-C0AF-83AC-263D-A3DBD62D8CC6">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>1EC05CD3-2DD3-CCB4-2481-7FA0628B6A8A</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RATING_VARSTA" id="1DC76CB4-104B-2C5C-0F26-895BBDDDE50A">
+<createdBy>root</createdBy>
+<createdTime>2025-12-07 16:46:15 UTC</createdTime>
+<generatorID>C87945F2-03DE-EBC7-97C5-4EFA0276E381</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>filme_rating_varsta_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<listOfValues>
+<valueDef value="AG" description="audiere generala"/>
+<valueDef value="AP-12" description="aprobare parentala sub 12 ani"/>
+<valueDef value="IM-18" description="restrictionat doar pentru adulti"/>
+<valueDef value="N-15" description="nerecomandat copiilor sub 15 ani"/>
+</listOfValues>
+<defaultValue>AG</defaultValue>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4400F88E-27CD-4BBB-83FA-289887BB807E" name="DETALII_FILME_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:31:09 UTC</createdTime>
+<generatorID>B2DDEAAE-EA88-8A1C-1F88-192D1B0E7DDE</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6E24DC22-A428-BB3D-BBD8-C8FEFF9B7D31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="458D0DEB-8746-8561-40D5-F3426D4F1219" name="DETALII_FILME__IDX">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:25:53 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>CFE1AD88-39B8-4F25-925C-0FE39531F685</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="6E24DC22-A428-BB3D-BBD8-C8FEFF9B7D31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="65C6794C-4BED-0B8F-A035-4C568661606F" name="filme_detalii_filme_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:25:53 UTC</createdTime>
+<generatorID>CFE1AD88-39B8-4F25-925C-0FE39531F685</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6E24DC22-A428-BB3D-BBD8-C8FEFF9B7D31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

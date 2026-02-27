@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E2B96151-BA28-2C38-ED86-F2A0FD598EB9" name="CLIENTI">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:32:39 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_CLIENT" id="C062A477-FEB1-4A33-42F5-04ACA8240BBA">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:32:50 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUME" id="E20CFB61-7040-759C-3A0F-D87E42A7B43C">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:33:01 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DATA_INREGISTRARII" id="8720923E-6D68-08A9-2CCB-8ABB79F28F06">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 15:11:04 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>clienti_data_inregistrarii_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="EMAIL" id="A97FC129-A670-EA03-2A93-C6B398CFC1B2">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:33:42 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>clienti_email_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="regexp_like (email, &apos;[a-z0-9._%-]+@[a-z0-9._%-]+\.[a-z]{2,4}&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TELEFON" id="FA2E3BB6-32F0-A1E9-B173-49F838FDD85C">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:33:29 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DATA_NASTERII" id="70587F6E-657E-7BBF-0FCC-AF4F9E3B6EFD">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:33:14 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7A2F2D7A-695D-D0F3-DA88-8B4C561DBB06" name="CLIENTI PK">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:33:13 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C062A477-FEB1-4A33-42F5-04ACA8240BBA</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="343CAFDC-4FB4-B75D-D3B0-7A87CF2FB596" name="client_email_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-09 23:54:35 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<newElementsIDs>A97FC129-A670-EA03-2A93-C6B398CFC1B2</newElementsIDs>
+<usedAttributes>
+<attributeRef>A97FC129-A670-EA03-2A93-C6B398CFC1B2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

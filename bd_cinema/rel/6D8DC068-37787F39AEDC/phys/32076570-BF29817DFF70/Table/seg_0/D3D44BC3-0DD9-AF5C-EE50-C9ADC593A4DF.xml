@@ -1,0 +1,56 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="SCAUNE" directorySegmentName="seg_0" id="D3D44BC3-0DD9-AF5C-EE50-C9ADC593A4DF">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_SALA" id="20BEE39C-39D0-502E-7588-526CD681CE48">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="POZITIE" id="2B183E3F-EEAC-4BD6-9295-900326CC3EE4">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RAND" id="DE4B0426-D672-B7CF-F91E-EF6CF22D855A">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_SCAUN" id="ED135CCC-ECBF-110B-0BF8-A2CFB4C2DB5D">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="sali_scaune_fk" id="88DF5AAF-BFE7-1F52-5655-6E879B4D937C">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="SCAUNE_PK" id="7E7225FA-C5A6-F317-96EB-98E19272D327">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="scaune_rand_pozitie_sala_id_uk" id="37C99E0D-B79F-AED5-3534-52105649E42D">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev11g>

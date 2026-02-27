@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A0A4D0BA-9969-E10A-6994-ECA15C4AA127" name="DETALII_FILME">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:37:05 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_FILM" id="DBA9A591-BB43-AC02-6093-EAADE1BBC154">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:25:49 UTC</createdTime>
+<generatorID>CFE1AD88-39B8-4F25-925C-0FE39531F685</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>9FDAE2BE-1D84-A17C-547A-56FFBF0DD101</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DURATA" id="E33E3DC4-6AF0-9A9F-9EDD-54F5AA57986B">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:37:21 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>detalii_filme_durata_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="TO_CHAR ( DURATA, &apos;HH24:MI:SS&apos; ) &gt;= &apos;00:40:00&apos;"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DATA_LANSARII" id="20F07D41-4D26-4FEE-4BF4-25C0CE4C3785">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:37:38 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="LIMBA_NATIVA" id="1EC05CD3-2DD3-CCB4-2481-7FA0628B6A8A">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:37:51 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="RATING_VARSTA" id="C87945F2-03DE-EBC7-97C5-4EFA0276E381">
+<createdBy>root</createdBy>
+<createdTime>2025-11-06 20:40:00 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>filme_rating_varsta_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<listOfValues>
+<valueDef value="AG" description="audiere generala"/>
+<valueDef value="AP-12" description="aprobare parentala sub 12 ani"/>
+<valueDef value="IM-18" description="restrictionata doar pentru adulti"/>
+<valueDef value="N-15" description="nerecomandate copiilor sub 15 ani"/>
+</listOfValues>
+<defaultValue>AG</defaultValue>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B2DDEAAE-EA88-8A1C-1F88-192D1B0E7DDE" name="DETALII_FILME PK">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 20:31:04 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DBA9A591-BB43-AC02-6093-EAADE1BBC154</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

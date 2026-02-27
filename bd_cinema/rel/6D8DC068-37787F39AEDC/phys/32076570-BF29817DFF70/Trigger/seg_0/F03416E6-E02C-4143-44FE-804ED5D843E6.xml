@@ -1,0 +1,23 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_proiectii_BRIU" directorySegmentName="seg_0" id="F03416E6-E02C-4143-44FE-804ED5D843E6">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:44:06 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+  v_conflicts NUMBER;
+BEGIN
+  SELECT COUNT(*) INTO v_conflicts
+  FROM PROIECTII p
+  WHERE p.ID_SALA = :NEW.ID_SALA
+    AND p.ID_PROIECTIE <> NVL(:NEW.ID_PROIECTIE, -1)
+    AND (:NEW.ORAR_INCEPUT < p.ORAR_SFARSIT AND :NEW.ORAR_SFARSIT > p.ORAR_INCEPUT);
+
+  IF v_conflicts > 0 THEN
+    RAISE_APPLICATION_ERROR(-20002, 'Proiectia intra in conflict cu alta proectie din aceasi sala si zi.');
+  END IF;
+END;
+]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>97B1FCC8-35A3-9837-0FC2-9944396B8188</table>
+</TriggerOraclev10g>

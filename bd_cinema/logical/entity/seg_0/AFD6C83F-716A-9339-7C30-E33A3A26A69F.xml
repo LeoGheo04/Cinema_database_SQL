@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AFD6C83F-716A-9339-7C30-E33A3A26A69F" name="GENURI_FILME">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:39:32 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_GEN" id="BDEEB4C2-B886-7431-E590-E155CF894785">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:39:42 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUME_GEN" id="904CCF04-94C8-6A63-E4C8-08095F783011">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:39:55 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>genuri_filme_nume_gen_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="" description=""/>
+<valueDef value="Actiune" description=""/>
+<valueDef value="Animatie" description=""/>
+<valueDef value="Aventura" description=""/>
+<valueDef value="Biografie" description=""/>
+<valueDef value="Comedie" description=""/>
+<valueDef value="Concert" description=""/>
+<valueDef value="Crima" description=""/>
+<valueDef value="Documentar" description=""/>
+<valueDef value="Drama" description=""/>
+<valueDef value="Familie" description=""/>
+<valueDef value="Fantastic" description=""/>
+<valueDef value="Fictiune" description=""/>
+<valueDef value="Horror" description=""/>
+<valueDef value="Istoric" description=""/>
+<valueDef value="Mister" description=""/>
+<valueDef value="Muzical" description=""/>
+<valueDef value="Romantic" description=""/>
+<valueDef value="Science Fiction" description=""/>
+<valueDef value="Thriller" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="41F8D6D9-48F2-7D56-DBE6-34D7ECC1DA41" name="GENURI_FILME PK">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:40:13 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BDEEB4C2-B886-7431-E590-E155CF894785</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="7A4F0D72-21B7-F19D-ACC9-B6FEA9EE49E6" name="genuri_filme_nume_genuri_uk">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 13:56:37 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<newElementsIDs>904CCF04-94C8-6A63-E4C8-08095F783011</newElementsIDs>
+<usedAttributes>
+<attributeRef>904CCF04-94C8-6A63-E4C8-08095F783011</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

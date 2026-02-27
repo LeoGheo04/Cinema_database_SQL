@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="bd_cinema" id="69FD8E61-AB72-9C7D-BB30-14DAA64CC230" version="3.5">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 11:48:21 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>69FD8E61-AB72-9C7D-BB30-14DAA64CC230</designId>
+</OSDM_Design>

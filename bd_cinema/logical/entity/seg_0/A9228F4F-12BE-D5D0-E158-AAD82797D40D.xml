@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A9228F4F-12BE-D5D0-E158-AAD82797D40D" name="REGIZORI_FILME">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:01:03 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_REGIZOR" id="7D55317F-4D4F-9A5D-FE5E-70AD6CCD7EB2">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:01:15 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUME_REGIZOR" id="F1EC95AA-1108-BB46-04AC-254BEBE5DFF2">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:01:49 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7EC1E9A3-2895-3FBB-26F5-4A49EB623C88" name="REGIZORI_FILME PK">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:01:45 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7D55317F-4D4F-9A5D-FE5E-70AD6CCD7EB2</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="FEF03835-D3A5-727D-3AAA-1AA97A24D100" name="regizori_filme_nume_regizor_uk">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:09:33 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<newElementsIDs>F1EC95AA-1108-BB46-04AC-254BEBE5DFF2</newElementsIDs>
+<usedAttributes>
+<attributeRef>F1EC95AA-1108-BB46-04AC-254BEBE5DFF2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

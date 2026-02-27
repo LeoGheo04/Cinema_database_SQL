@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_bilete_BRI" directorySegmentName="seg_0" id="2EB2ED27-1716-76C6-AD01-122607ACF781">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:39:55 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<actions>INSERT</actions>
+<body><![CDATA[DECLARE
+    v_id_sala_proiectii  	NUMBER(2);
+    v_id_sala_scaune        	NUMBER(2);
+    v_rating_varsta         	NUMBER(2);
+    v_varsta		        	NUMBER(3);
+BEGIN
+	IF ( :new.data_achizitionarii < SYSDATE OR :new.data_achizitionarii > SYSDATE )
+	THEN
+		RAISE_APPLICATION_ERROR ( -20001, 'Data invalida: ' || TO_CHAR( :new.data_achizitionarii, 
+		'DD.MM.YYYY' ) || ' trebuie sa fie egala cu SYSDATE (valoare default).' );
+	END IF;
+
+	SELECT TRUNC(MONTHS_BETWEEN(SYSDATE, NVL(DATA_NASTERII, SYSDATE)) / 12) INTO v_varsta
+	FROM CLIENTI
+	WHERE ID_CLIENT = :NEW.ID_CLIENT;
+
+	SELECT 
+		CASE DF.RATING_VARSTA 
+			WHEN 'AG'    THEN 0
+			WHEN 'AP-12' THEN 12
+			WHEN 'N-15'  THEN 15
+			WHEN 'IM-18' THEN 18
+		END
+	INTO v_rating_varsta
+	FROM
+		PROIECTII P,
+		FILME F,
+		DETALII_FILME DF
+	WHERE
+		P.ID_PROIECTIE = :NEW.ID_PROIECTIE AND
+		P.ID_FILM = F.ID_FILM AND
+		F.ID_FILM = DF.ID_FILM;
+
+	IF v_varsta < v_rating_varsta AND v_rating_varsta != 0 THEN
+		RAISE_APPLICATION_ERROR (
+			-20002,
+			'Client-ul nu este valabil pentru vizionarea filmului selectat!'
+		);
+	END IF;
+
+	SELECT P.ID_SALA, S.ID_SALA
+	INTO v_id_sala_proiectii, v_id_sala_scaune
+	FROM 
+        SCAUNE      S,
+        PROIECTII   P
+	WHERE ID_SCAUN = :NEW.ID_SCAUN AND
+          ID_PROIECTIE = :NEW.ID_PROIECTIE;
+	
+	IF v_id_sala_proiectii <> v_id_sala_scaune THEN
+	  RAISE_APPLICATION_ERROR(
+	      -20003,
+	      'Scaunul apartine unei alte sali!'
+	  );
+	END IF;
+	
+END; ]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>ABD81EBB-85F5-6CDE-D7A3-70BA8CCC3806</table>
+</TriggerOraclev10g>

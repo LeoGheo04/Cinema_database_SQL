@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EEB0CB8F-416F-67CA-A9C9-AF63805C5E0E" name="filme_regizori_filme_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="FILME_ID_FILM" id="21B44FF6-86FD-5213-49A9-BAB07B3785D5">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E061D541-962D-C930-260A-7A74C07630D8" referredColumn="6BB71C59-DCDB-F41D-B426-B6C03916A653"/>
+</associations>
+</Column>
+<Column name="REGIZORI_FILME_ID_REGIZOR" id="8B6EAD0B-C64E-DE7D-2FFA-78BE2F207BA5">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3B90725B-5550-5B2A-72D7-D690CAAF5467" referredColumn="4B043703-2158-11F4-6D05-AA206A0A95BA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="87951834-EF8B-B8BD-02F1-804C6267FBB0" name="filme_regizori_filme_fk_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21B44FF6-86FD-5213-49A9-BAB07B3785D5"/>
+<colUsage columnID="8B6EAD0B-C64E-DE7D-2FFA-78BE2F207BA5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7ABEA1A7-F107-2FCD-FCC5-77331C59D5C6" name="filme_regizori_filme_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>12FD7441-59C5-4018-9BAD-71E5CF533818</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21B44FF6-86FD-5213-49A9-BAB07B3785D5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5B14F8E4-DEB2-C1EE-E4E6-06F55A26D948" name="filme_regizori_filme_fkv2">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>12FD7441-59C5-4018-9BAD-71E5CF533818</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8B6EAD0B-C64E-DE7D-2FFA-78BE2F207BA5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

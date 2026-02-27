@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="059414D4-3D4D-A7C0-8B66-297751FDD49F" name="REGIZORI_FILME">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>A9228F4F-12BE-D5D0-E158-AAD82797D40D</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_REGIZOR" id="4B043703-2158-11F4-6D05-AA206A0A95BA">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>7D55317F-4D4F-9A5D-FE5E-70AD6CCD7EB2</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUME_REGIZOR" id="3125CF10-3105-5C1E-8287-8F707ADDA591">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>F1EC95AA-1108-BB46-04AC-254BEBE5DFF2</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CFE1805B-CBC8-4948-092F-A1BF25ED9B85" name="REGIZORI_FILME_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>7EC1E9A3-2895-3FBB-26F5-4A49EB623C88</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4B043703-2158-11F4-6D05-AA206A0A95BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3D423B0F-8960-6F7E-D890-95558BE0CBAF" name="regizori_filme_nume_regizor_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>FEF03835-D3A5-727D-3AAA-1AA97A24D100</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3125CF10-3105-5C1E-8287-8F707ADDA591"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

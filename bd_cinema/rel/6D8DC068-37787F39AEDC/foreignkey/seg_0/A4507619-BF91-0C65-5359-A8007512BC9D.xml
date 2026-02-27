@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A4507619-BF91-0C65-5359-A8007512BC9D" containerWithKeyObject="D3D44BC3-0DD9-AF5C-EE50-C9ADC593A4DF" localFKIndex="88DF5AAF-BFE7-1F52-5655-6E879B4D937C" name="sali_scaune_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>6D8653FD-193A-A4AE-17F0-2C884546B390</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<referredTableLongName>SALI</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>76919A30-7237-6829-3989-B6C47482BE2E</referredTableID>
+<keyObject>D7DF3A36-517B-FABC-DA16-7526C4F84F8E</keyObject>
+<referredKeyID>D7DF3A36-517B-FABC-DA16-7526C4F84F8E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_SALA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

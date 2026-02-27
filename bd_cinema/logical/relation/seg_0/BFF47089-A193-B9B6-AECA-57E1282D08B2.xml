@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="proectii_bilete_fk" directorySegmentName="seg_0" id="BFF47089-A193-B9B6-AECA-57E1282D08B2">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:37:54 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<sourcePk>5692D6F6-6245-B13B-CD15-2DC2F0F9EE64</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>este achitata</nameOnSource>
+<nameOnTarget>achiteaza</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>ED2B0F5C-4F41-CAF6-B0DD-E353C89D11C5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A0164371-3AFE-59D8-CA08-52B5EFE96CFD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="ED2B0F5C-4F41-CAF6-B0DD-E353C89D11C5" name="PROIECTII">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:15:22 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_PROIECTIE" id="F868854A-524C-DF47-CCC0-325B5471C769">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:15:31 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ORAR_INCEPUT" id="BCA410A2-81CD-38D0-40C3-DC5794282F74">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:16:00 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<constraintName>proiectii_orar_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="orar_inceput&lt; orar_sfarsit"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ORAR_SFARSIT" id="DB0CD47A-704B-4ABA-9472-BBC0CF1E64C0">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:17:07 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PRET_BILET" id="5E6D969D-AEA5-9099-3B5A-2AC18AE9C4A6">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 15:09:42 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_FILM" id="EA46E91A-6906-64BB-3B7A-3BBA12D394DA">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:28:03 UTC</createdTime>
+<generatorID>3CFCCDC4-A9C7-186A-4A29-3FB30ED7ABE1</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>9FDAE2BE-1D84-A17C-547A-56FFBF0DD101</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_SALA" id="9F275328-DF38-3981-1B41-BDF097D048BD">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:34:56 UTC</createdTime>
+<generatorID>35E1136D-9534-1369-FBF8-4DC8C4E1EB06</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<referedAttribute>F0A9B729-B033-2396-0989-F597059CF020</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5692D6F6-6245-B13B-CD15-2DC2F0F9EE64" name="PROIECTII PK">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 14:17:42 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F868854A-524C-DF47-CCC0-325B5471C769</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

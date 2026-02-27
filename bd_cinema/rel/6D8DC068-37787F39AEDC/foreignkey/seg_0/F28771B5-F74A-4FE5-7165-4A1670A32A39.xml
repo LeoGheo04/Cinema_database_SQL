@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F28771B5-F74A-4FE5-7165-4A1670A32A39" containerWithKeyObject="991116BD-F86D-68F3-5511-80386FDE59CA" localFKIndex="22D7A9AA-A9D4-4470-42C8-3B4229560525" name="clienti_feedback_fk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>A73D8992-5FDF-36D9-2EA3-A4F00D819606</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<referredTableLongName>CLIENTI</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9CF4A156-45F1-B99A-AD63-C4B402F69406</referredTableID>
+<keyObject>CE3336DD-74EA-09E3-0ADD-ECE30DFA95EF</keyObject>
+<referredKeyID>CE3336DD-74EA-09E3-0ADD-ECE30DFA95EF</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_CLIENT</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="filme_proiectii_fk" directorySegmentName="seg_0" id="3CFCCDC4-A9C7-186A-4A29-3FB30ED7ABE1">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:28:03 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<sourcePk>619F759B-B4A9-9DCC-E076-AB0A3C5812AB</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are</nameOnSource>
+<nameOnTarget>contine</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>544D8F83-65DA-607C-1E88-364FED70B999</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>ED2B0F5C-4F41-CAF6-B0DD-E353C89D11C5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

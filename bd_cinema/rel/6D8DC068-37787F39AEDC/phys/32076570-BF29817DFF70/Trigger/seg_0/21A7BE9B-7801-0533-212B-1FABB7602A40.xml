@@ -1,0 +1,24 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_scaune_BRIU" directorySegmentName="seg_0" id="21A7BE9B-7801-0533-212B-1FABB7602A40">
+<createdBy>root</createdBy>
+<createdTime>2025-12-01 11:07:43 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+	v_max_rand	NUMBER(2);
+	v_max_pozitie  NUMBER(2);
+BEGIN
+
+	SELECT s.MAX_RAND, s.MAX_POZITIE
+	INTO v_max_rand, v_max_pozitie
+	FROM SALI s
+	WHERE s.ID_SALA = :NEW.ID_SALA;
+
+	IF (:NEW.RAND > v_max_rand OR :NEW.POZITIE > v_max_pozitie) THEN
+		RAISE_APPLICATION_ERROR(-20010, 'Scaunul introdus depaseste randul/pozitia maxima a salii.');
+	END IF;
+END;
+	]]></body>
+<triggerTime>BEFORE</triggerTime>
+<table>D3D44BC3-0DD9-AF5C-EE50-C9ADC593A4DF</table>
+</TriggerOraclev10g>

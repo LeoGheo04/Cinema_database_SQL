@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B3869187-37BE-F940-1B88-897697FE2C22" name="GENURI_FILME">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>AFD6C83F-716A-9339-7C30-E33A3A26A69F</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_GEN" id="EACC4A81-A4FF-2520-7BB1-E55C1D0AF82C">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>BDEEB4C2-B886-7431-E590-E155CF894785</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUME_GEN" id="DF1BEF14-E3AA-D539-13AD-B85C1DC4DCA2">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>904CCF04-94C8-6A63-E4C8-08095F783011</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<constraintName>genuri_filme_nume_gen_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="Actiune" description=""/>
+<valueDef value="Animatie" description=""/>
+<valueDef value="Aventura" description=""/>
+<valueDef value="Biografie" description=""/>
+<valueDef value="Comedie" description=""/>
+<valueDef value="Concert" description=""/>
+<valueDef value="Crima" description=""/>
+<valueDef value="Documentar" description=""/>
+<valueDef value="Drama" description=""/>
+<valueDef value="Familie" description=""/>
+<valueDef value="Fantastic" description=""/>
+<valueDef value="Fictiune" description=""/>
+<valueDef value="Horror" description=""/>
+<valueDef value="Istoric" description=""/>
+<valueDef value="Mister" description=""/>
+<valueDef value="Muzical" description=""/>
+<valueDef value="Romantic" description=""/>
+<valueDef value="Science Fiction" description=""/>
+<valueDef value="Thriller" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E11E3C78-5962-9E36-982C-DA2EE0B347A6" name="GENURI_FILME_PK">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>41F8D6D9-48F2-7D56-DBE6-34D7ECC1DA41</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EACC4A81-A4FF-2520-7BB1-E55C1D0AF82C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C34BCF1C-7706-7D18-63F2-0C3B7635DB72" name="genuri_filme_nume_genuri_uk">
+<createdBy>root</createdBy>
+<createdTime>2025-11-21 23:24:48 UTC</createdTime>
+<generatorID>7A4F0D72-21B7-F19D-ACC9-B6FEA9EE49E6</generatorID>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF1BEF14-E3AA-D539-13AD-B85C1DC4DCA2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

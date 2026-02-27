@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="clienti_bilete_fk" directorySegmentName="seg_0" id="3AABA223-F37D-2ED3-CB97-8380F4D97867">
+<createdBy>root</createdBy>
+<createdTime>2025-10-31 16:55:48 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<sourcePk>7A2F2D7A-695D-D0F3-DA88-8B4C561DBB06</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>cumpara</nameOnSource>
+<nameOnTarget>este achitat</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E2B96151-BA28-2C38-ED86-F2A0FD598EB9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A0164371-3AFE-59D8-CA08-52B5EFE96CFD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

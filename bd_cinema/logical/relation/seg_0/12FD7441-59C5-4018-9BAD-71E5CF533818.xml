@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="filme_regizori_filme_fk" directorySegmentName="seg_0" id="12FD7441-59C5-4018-9BAD-71E5CF533818">
+<createdBy>leomasterofunix</createdBy>
+<createdTime>2025-10-25 15:06:07 UTC</createdTime>
+<ownerDesignName>bd_cinema</ownerDesignName>
+<engineerTo>
+<item key="6D8DC068-A0EB-0AB3-1C0B-37787F39AEDC" value="true"/>
+</engineerTo>
+<sourcePk>619F759B-B4A9-9DCC-E076-AB0A3C5812AB</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>are</nameOnSource>
+<nameOnTarget>a produs</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>544D8F83-65DA-607C-1E88-364FED70B999</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A9228F4F-12BE-D5D0-E158-AAD82797D40D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
